@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="./src/input.css">
+
+</head>
+
+<body>
+    <header class="fixed top-0 left-0 w-full bg-gray-100 z-50 flex items-center justify-between pt-5 pb-4 pl-10 pr-10 shadow-md">
+        <div class="flex items-center space-x-10">
+            <h1 class="text-2xl font-semibold text-blue-400">Payme</h1>
+            <nav>
+                <ul class="hidden md:flex gap-5" id="nav-links-md-lg">
+                    <li><a href="#" class="hover:text-blue-600 transition">Home</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition">About</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition">Testimorials</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="flex items-center space-x-5">
+            <button class="hidden sm:inline px-4 py-2 hover:bg-gray-200 transition">Sign in</button>
+            <button class="bg-blue-400 text-white px-5 py-2  transition duration-500 ease-in-out transform hover:bg-blue-600 hover:scale-105 hidden sm:inline">
+                Sign up
+            </button>
+            <button id="hamburger"
+                class="sm:hidden z-50 flex flex-col gap-1 p-2 rounded-md bg-gray-100 hover:bg-gray-200 transition transform hover:scale-110">
+                <span class="w-7 h-1 bg-blue-400 rounded-full transition-all duration-300 origin-left"></span>
+                <span class="w-7 h-1 bg-blue-400 rounded-full transition-all duration-300 origin-left"></span>
+                <span class="w-7 h-1 bg-blue-400 rounded-full transition-all duration-300 origin-left"></span>
+            </button>
+        </div>
+
+        <ul id="mobile-nav"
+            class="sm:hidden fixed top-0 left-0 w-full h-1/2 bg-gray-100/50 backdrop-blur-md flex flex-col justify-center items-center gap-6 text-2xl font-medium hidden z-40">
+            <li><a class="text-blue-400 hover:text-blue-600 transition" href="#">Home</a></li>
+            <li><a class="text-blue-400 hover:text-blue-600 transition" href="#">About</a></li>
+            <li><a class="text-blue-400 hover:text-blue-600 transition" href="#project">Project</a></li>
+            <li><a class="text-blue-400 hover:text-blue-600 transition" href="#contact">Contact</a></li>
+        </ul>
+    </header>
+
+    <main class="pt-24 pb-10 overflow-x-hidden">
+        <section
+            class="relative overflow-x-hidden px-4 sm:px-6 md:px-16 flex flex-col-reverse md:flex-row items-center justify-between gap-8"
+            id="bg">
+
+            <div class="order-2 md:order-1 w-full md:w-1/2 mt-8 md:mt-0 space-y-5 text-center md:text-left">
+                <h2 class="text-4xl sm:text-5xl md:text-6xl font-light">Providing</h2>
+                <h2 class="text-4xl sm:text-5xl md:text-6xl font-light">Best</h2>
+                <h2 class="text-4xl sm:text-5xl md:text-6xl text-blue-400 font-semibold">WEB Services</h2>
+
+                <p class="text-lg sm:text-xl md:text-2xl text-gray-600 pt-2">
+                    <span id="typewriter" class="text-2xl sm:text-3xl md:text-4xl font-semibold"></span>
+                    <span class="cursor"></span>
+                </p>
+
+                <p class="text-gray-800 pt-2 text-sm sm:text-base md:text-lg leading-relaxed">
+                    Letter of on become he tended active enable to. Vicinity <br class="hidden md:block">
+                    relation sensible sociable surprise screened no up as.
+                </p>
+
+                <div class="space-x-5 pt-3 flex justify-center md:justify-start">
+                    <button class="bg-blue-400 px-6 py-3 font-semibold text-white text-sm sm:text-base">
+                        Get Started
+                    </button>
+                    <button
+                        class="border text-blue-400 px-6 py-3 font-semibold transition duration-700 hover:bg-blue-400 hover:text-white text-sm sm:text-base">
+                        Explore
+                    </button>
+                </div>
+            </div>
+
+            <div class="order-1 md:order-2 w-full md:w-1/2 flex justify-center">
+                <img src="./images/a1.png" alt="" class="w-full max-w-[350px] md:max-w-[560px] h-auto">
+            </div>
+
+        </section>
+
+
+        <section class="mb-20 overflow-hidden">
+            <div id="logoSection" class="bg-gray-100 text-2xl font-serif flex justify-center pt-7 pb-7 font-semibold
+         -translate-x-20 transition-all duration-700">
+
+                <ul class="flex gap-10 sm:gap-5 flex-wrap justify-center">
+                    <li>planday</li>
+                    <li>Umbraco</li>
+                    <li>Pearlfisher</li>
+                    <li>Brightpearl</li>
+                    <li>planday</li>
+                </ul>
+
+            </div>
+        </section>
+        <section class="h-auto flex flex-col items-center mt-10 space-y-5 px-4 sm:px-6 md:px-16 w-full">
+            <div id="textBox" class="translate-y-10 transition-all duration-700 text-center w-full max-w-3xl">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-light">
+                    Best <span class="font-semibold text-blue-300">Services</span>
+                </h1>
+
+                <p class="text-center mt-5 text-sm sm:text-base md:text-lg">
+                    Letter of on become he tended active enable to.
+                    Vicinity relation sensible sociable <br>
+                    surprise screened no up as.
+                </p>
+            </div>
+            <div class="flex flex-col items-center space-y-10 mt-10 mb-10 w-full">
+
+                <div class="w-full flex flex-col md:flex-row justify-center items-center gap-6 md:gap-2">
+                    <img id="img1" src="./images/img1.png" alt="image"
+                        class="w-full max-w-[360px] sm:max-w-[420px] md:max-w-[450px] -translate-x-10 transition-all duration-700">
+
+                    <img id="img2" src="./images/img2.png" alt="image"
+                        class="w-full max-w-[360px] sm:max-w-[420px] md:max-w-[450px] mt-6 md:mt-0 translate-x-10 transition-all duration-700 mt-6">
+                </div>
+
+                <div class="w-full flex flex-col md:flex-row justify-center items-center gap-6 md:gap-10">
+                    <img id="img3" src="./images/img3.png" alt="image"
+                        class="w-full max-w-[360px] sm:max-w-[420px] md:max-w-[450px] translate-y-10 -translate-x-5 transition-all duration-700">
+
+                    <img id="img4" src="./images/img4.png" alt="image"
+                        class="w-full max-w-[360px] sm:max-w-[420px] md:max-w-[450px] mt-6 md:mt-0 translate-y-10 translate-x-5 transition-all duration-700">
+                </div>
+
+                <button
+                    class="border border-sky-400 px-10 py-2 rounded-xl hover:bg-sky-500 hover:text-white text-sky-400 transition duration-500 mt-6">
+                    Explore all
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="w-full h-auto bg-gray-100 px-4 sm:px-6 md:px-16 py-16">
+            <div class="flex flex-col items-center max-w-7xl mx-auto">
+                <h1 class="font-light text-4xl sm:text-5xl mt-10">
+                    Our <span class="text-4xl sm:text-5xl font-semibold text-sky-400">Feature</span>
+                </h1>
+
+                <p class="mt-5 sm:mt-10 text-center text-gray-700 max-w-2xl">
+                    Letter of on become he tended active enable to. Vicinity relation sensible
+                    sociable <br class="hidden sm:block"> surprisescreened no up as.
+                </p>
+
+                <div class="flex flex-wrap justify-center gap-8 mt-10 md:mt-20">
+                    <div
+                        class="bg-white rounded-xl shadow-lg w-full max-w-[350px] h-auto min-h-[45vh] text-center p-7 flex flex-col items-center justify-between">
+                        <h1 class="text-sky-400 font-semibold text-2xl">Work Load</h1>
+                        <p class="pt-5 flex-grow">
+                            Outward clothes promise at gravity do excited. Sufficient particular impossible
+                            by reasonable oh expression is. Yet preference connection unpleasant yet melancholy but end
+                            appearance.
+                        </p>
+                        <button class="bg-sky-600 hover:bg-sky-700 rounded-xl px-5 py-2 text-white mt-5">
+                            Learn more
+                        </button>
+                    </div>
+
+                    <div
+                        class="border rounded-xl border-gray-300 w-full max-w-[350px] h-auto min-h-[45vh] text-center p-7 flex flex-col items-center justify-between">
+                        <h1 class="text-2xl font-semibold">Time Tracking</h1>
+                        <p class="pt-5 flex-grow">
+                            Outward clothes promise at gravity do excited. Sufficient particular impossible
+                            by reasonable oh expression is. Yet preference connection unpleasant yet melancholy but end
+                            appearance.
+                        </p>
+                        <button class="bg-sky-600 hover:bg-sky-700 rounded-xl px-5 py-2 text-white mt-5">
+                            Learn more
+                        </button>
+                    </div>
+
+                    <div
+                        class="border rounded-xl border-gray-300 w-full max-w-[350px] h-auto min-h-[45vh] text-center p-7 flex flex-col items-center justify-between">
+                        <h1 class="text-2xl font-semibold">Collaborations</h1>
+                        <p class="pt-5 flex-grow">
+                            Outward clothes promise at gravity do excited. Sufficient particular impossible by
+                            reasonable oh expression is. Yet preference connection unpleasant yet melancholy but end
+                            appearance.
+                        </p>
+                        <button class="bg-sky-600 hover:bg-sky-700 rounded-xl px-5 py-2 text-white mt-5">
+                            Learn more
+                        </button>
+                    </div>
+                </div>
+
+                <button
+                    class="border border-sky-400 px-10 py-2 rounded-xl hover:bg-sky-500 hover:text-white p-2 text-sky-400 mt-12 mb-5 transition duration-500 ease-in-out transform">
+                    Explore all
+                </button>
+
+            </div>
+        </section>
+
+        <section class="w-full h-auto bg-white px-4 sm:px-8 md:px-16 py-16">
+            <div class="flex flex-col items-center">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-light">
+                        What <span class="font-semibold text-sky-400">Clints</span> Say
+                    </h1>
+                    <p class="mt-6 text-gray-600 text-sm sm:text-base leading-relaxed">
+                        Letter of on become he tended active enable to. Vicinity relation sensible <br
+                            class="hidden sm:block">
+                        sociable surprise screened no up as.
+                    </p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-0 w-full max-w-5xl ">
+                    <div class="flex justify-center md:justify-start w-full md:w-auto">
+                        <img src="./images/b2.png" class="w-[260px] sm:w-[320px] md:w-[380px] shadow-md">
+                    </div>
+                    <div
+                        class="bg-gray-100 w-full md:w-[650px] md:h-[48vh] md:rounded-tr-xl md:rounded-bt-xl p-6 sm:p-10 shadow ">
+
+                        <h2 class="text-2xl font-semibold">Best Developers</h2>
+
+                        <p class="mt-5 text-gray-700 leading-relaxed text-sm sm:text-base">
+                            Outward clothes promise at gravity do excited. Sufficient particular impossible
+                            by reasonable oh expression is. Yet preference connection unpleasant yet melancholy but end
+                            appearance. And excellence partiality estimating terminated day everything.
+                        </p>
+                        <div class="flex gap-1 mt-5 justify-center md:justify-start">
+                            <img src="./images/star.png" class="w-4">
+                            <img src="./images/star.png" class="w-4">
+                            <img src="./images/star.png" class="w-4">
+                            <img src="./images/star.png" class="w-4">
+                            <img src="./images/star.png" class="w-4">
+                        </div>
+
+                        <p class="mt-4 font-semibold">Abdullah</p>
+                    </div>
+                </div>
+                <img src="./images/blts.png" class="mt-14 w-[80px] max-w-xs sm:max-w-sm md:max-w-md opacity-90">
+
+            </div>
+        </section>
+
+        <section class="w-full h-auto flex flex-col items-center px-4 sm:px-6 md:px-16 py-16">
+            <h1 class="font-light text-4xl sm:text-5xl text-center">
+                Our <span class="font-semibold text-sky-400">Pricing Plan</span>
+            </h1>
+            <div class="flex flex-col md:flex-row gap-8 mt-10 items-center w-full justify-center flex-wrap">
+
+                <div class="w-full max-w-[320px] p-5 bg-gray-100 rounded-2xl flex flex-col items-center">
+                    <h1 class="text-2xl sm:text-3xl text-center font-semibold mb-3">For Starter</h1>
+                    <p class="text-3xl sm:text-4xl font-bold text-center">$59</p>
+                    <ul class="space-y-3 mt-3 text-sm sm:text-base w-full">
+                        <li class="flex gap-2 items-center"><img src="./images/checked.png" class="w-4">Feedback
+                            Categorization</li>
+                        <li class="flex gap-2 items-center"><img src="./images/checked.png" class="w-4">Features
+                            prioritization</li>
+                        <li class="flex gap-2 items-center"><img src="./images/checked.png" class="w-4">Real-time
+                            collaboration</li>
+                    </ul>
+                    <button
+                        class="mt-5 px-5 py-2 border border-sky-400 text-sky-500 hover:text-white hover:bg-sky-500 rounded-xl transition duration-500 w-full">
+                        Request Demo
+                    </button>
+                </div>
+
+                <div
+                    class="w-full max-w-[320px] p-5 rounded-2xl shadow-2xl flex flex-col items-center border border-gray-100">
+                    <h1 class="text-3xl sm:text-4xl font-semibold mb-3 text-sky-500 text-center">For Teams</h1>
+                    <p class="text-3xl sm:text-4xl font-bold text-sky-500 text-center">$99</p>
+                    <ul class="space-y-3 mt-3 text-sm sm:text-base w-full">
+                        <li class="flex gap-2 items-center text-sky-500"><img src="./images/checked.png"
+                                class="w-4">Feedback Categorization</li>
+                        <li class="flex gap-2 items-center text-sky-500"><img src="./images/checked.png"
+                                class="w-4">Features prioritization</li>
+                        <li class="flex gap-2 items-center text-sky-500"><img src="./images/checked.png"
+                                class="w-4">Real-time collaboration</li>
+                    </ul>
+                    <button class="mt-5 px-5 py-2 bg-sky-500 text-white rounded-xl w-full">
+                        Request Demo
+                    </button>
+                </div>
+
+                <div class="w-full max-w-[320px] p-5 bg-gray-100 rounded-2xl flex flex-col items-center">
+                    <h1 class="text-2xl sm:text-3xl text-center font-semibold mb-3">For Custom</h1>
+                    <p class="text-3xl sm:text-4xl font-bold text-center">Custom</p>
+                    <ul class="space-y-3 mt-3 text-sm sm:text-base w-full">
+                        <li class="flex gap-2 items-center"><img src="./images/checked.png" class="w-4">Feedback
+                            Categorization</li>
+                        <li class="flex gap-2 items-center"><img src="./images/checked.png" class="w-4">Features
+                            prioritization</li>
+                    </ul>
+                    <button
+                        class="mt-5 px-5 py-2 border border-sky-400 text-sky-500 hover:text-white hover:bg-sky-500 rounded-xl transition duration-500 w-full">
+                        Request Demo
+                    </button>
+                </div>
+
+            </div>
+        </section>
+        <section class="w-full h-auto flex flex-col items-center px-4 sm:px-6 md:px-16 py-10 md:py-16">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-semibold text-center">FAQs</h1>
+
+            <div class="mt-10 md:mt-12 w-full max-w-3xl">
+
+                <div class="faq-item w-full mb-4">
+                    <div class="faq-header w-full border border-gray-200 hover:border-sky-400 transition duration-500 p-4 flex justify-between items-center cursor-pointer bg-white"
+                        id="heading1">
+                        <h3 class="text-sm sm:text-base font-medium pr-4">
+                            - she met humoured sir breeding her. Six curiosity day assurance bed necessary.
+                        </h3>
+                        <span class="arrow flex items-center transform rotate-0 transition-transform duration-300">
+                            <img src="./images/arrow.png" alt="arrow" class="w-[20px]">
+                        </span>
+                    </div>
+                    <div class="faq-content w-full hidden">
+                        <p class="p-4 border border-t-0 border-gray-100 text-sm sm:text-base text-gray-700 bg-gray-50">
+                            Relation so in confined smallest children unpacked delicate. Why sir end believe uncivil
+                            respect. Always get adieus nature day course for common. My little garret repair to desire
+                            he esteem.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item w-full mb-4">
+                    <div class="faq-header w-full border border-gray-200 hover:border-sky-400 transition duration-500 p-4 flex justify-between items-center cursor-pointer bg-white"
+                        id="heading2">
+                        <h3 class="text-sm sm:text-base font-medium pr-4">
+                            + And excellence partiality estimating terminated day everything?
+                        </h3>
+                        <span class="arrow flex items-center transform rotate-0 transition-transform duration-300">
+                            <img src="./images/arrow.png" alt="arrow" class="w-[20px]">
+                        </span>
+                    </div>
+                    <div class="faq-content w-full hidden">
+                        <p class="p-4 border border-t-0 border-gray-100 text-sm sm:text-base text-gray-700 bg-gray-50">
+                            Relation so in confined smallest children unpacked delicate. Why sir end believe
+                            uncivil respect. Always get adieus nature day course for common. My little garret repair to
+                            desire he esteem.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item w-full mb-4">
+                    <div class="faq-header w-full border border-gray-200 hover:border-sky-400 transition duration-500 p-4 flex justify-between items-center cursor-pointer bg-white"
+                        id="heading3">
+                        <h3 class="text-sm sm:text-base font-medium pr-4">
+                            + Latter person am secure of estate genius at?
+                        </h3>
+                        <span class="arrow flex items-center transform rotate-0 transition-transform duration-300">
+                            <img src="./images/arrow.png" alt="arrow" class="w-[20px]">
+                        </span>
+                    </div>
+                    <div class="faq-content w-full hidden">
+                        <p class="p-4 border border-t-0 border-gray-100 text-sm sm:text-base text-gray-700 bg-gray-50">
+                            Relation so in confined smallest children unpacked delicate. Why sir end believe uncivil
+                            respect. Always get adieus nature day course for common. My little garret repair to desire
+                            he esteem.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item w-full mb-4">
+                    <div class="faq-header w-full border border-gray-200 hover:border-sky-400 transition duration-500 p-4 flex justify-between items-center cursor-pointer bg-white"
+                        id="heading4">
+                        <h3 class="text-sm sm:text-base font-medium pr-4">
+                            + Whatever landlord yourself at by pleasure of children be?
+                        </h3>
+                        <span class="arrow flex items-center transform rotate-0 transition-transform duration-300">
+                            <img src="./images/arrow.png" alt="arrow" class="w-[20px]">
+                        </span>
+                    </div>
+                    <div class="faq-content w-full hidden">
+                        <p class="p-4 border border-t-0 border-gray-100 text-sm sm:text-base text-gray-700 bg-gray-50">
+                            Relation so in confined smallest children unpacked delicate. Why sir end believe uncivil
+                            respect. Always get adieus nature day course for common. My little garret repair to desire
+                            he esteem.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="w-full h-auto flex flex-col items-center px-4 py-10 mb-10" id="project">
+            <div class="flex flex-col items-center space-y-3 text-center">
+                <h1 class="text-4xl sm:text-5xl font-semibold text-sky-400">Some Mini Project</h1>
+                <p class="text-xl sm:text-2xl font-semibold text-gray-700">Language : HTML , CSS , Javascript</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-8 mt-10 items-center w-full justify-center flex-wrap">
+
+                <div class="w-full max-w-[320px] bg-gray-200 rounded-2xl flex flex-col items-center pb-6">
+                    <h1 class="border w-full border-gray-400 rounded-t-2xl p-2 text-center text-2xl bg-gray-300">
+                        Featured project</h1>
+                    <h2 class="text-2xl text-sky-400 font-semibold mt-4 text-center">Daraz-clone</h2>
+                    <p class="text-sm text-gray-700 p-4 text-center">
+                        A responsive website built with HTML, CSS, and JavaScript. Features include modern layout and
+                        interactive elements.
+                    </p>
+                    <a href="#">
+                        <button
+                            class="px-5 py-2 text-sky-500 border border-sky-400 rounded-xl hover:text-white hover:bg-sky-500 transition duration-500">
+                            View project
+                        </button>
+                    </a>
+                </div>
+
+                <div class="w-full max-w-[320px] bg-gray-200 rounded-2xl flex flex-col items-center pb-6">
+                    <h1 class="border w-full border-gray-400 rounded-t-2xl p-2 text-center text-2xl bg-gray-300">
+                        Featured project</h1>
+                    <h2 class="text-2xl text-sky-400 font-semibold mt-4 text-center">Bank-clone</h2>
+                    <p class="text-sm text-gray-700 p-4 text-center">
+                        A responsive website built with HTML, CSS, and JavaScript. Features include modern layout and
+                        interactive elements.
+                    </p>
+                    <a href="#">
+                        <button
+                            class="px-5 py-2 text-sky-500 border border-sky-400 rounded-xl hover:text-white hover:bg-sky-500 transition duration-500">
+                            View project
+                        </button>
+                    </a>
+                </div>
+
+                <div class="w-full max-w-[320px] bg-gray-200 rounded-2xl flex flex-col items-center pb-6">
+                    <h1 class="border w-full border-gray-400 rounded-t-2xl p-2 text-center text-2xl bg-gray-300">
+                        Featured project</h1>
+                    <h2 class="text-2xl text-sky-400 font-semibold mt-4 text-center">Cars.com</h2>
+                    <p class="text-sm text-gray-700 p-4 text-center">
+                        A responsive website built with HTML, CSS, and JavaScript. Features include modern layout and
+                        interactive elements.
+                    </p>
+                    <a href="#">
+                        <button
+                            class="px-5 py-2 text-sky-500 border border-sky-400 rounded-xl hover:text-white hover:bg-sky-500 transition duration-500">
+                            View project
+                        </button>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer id="contact">
+        <section class="bg-gray-800 text-white">
+            <div class="flex flex-col items-center text-center py-20 px-4">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">People who are</h1>
+                <h2 class="text-3xl md:text-5xl font-bold mb-10">ready took these courses!</h2>
+                <button
+                    class="border rounded-xl border-white px-8 py-3 font-semibold hover:bg-white hover:text-gray-800 transition">
+                    Schedule Demo
+                </button>
+            </div>
+            <div class="max-w-6xl mx-auto px-4 pb-20">
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 text-left">
+                    <div>
+                        <h3 class="font-bold mb-2 text-4xl">Payme</h3>
+                        <p>Crechterwoord K12 182 DK <br>Alknjkcb, All Rights Reserved</p>
+                    </div>
+                    <div>
+                        <h3 class="font-bold mb-2 text-2xl">Links</h3>
+                        <ul class="space-y-1">
+                            <li>Overons</li>
+                            <li>Social Media</li>
+                            <li>Counters</li>
+                            <li>Contact</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold mb-2 text-2xl">Component</h3>
+                        <ul class="space-y-1">
+                            <li>Terms & Conditions</li>
+                            <li>Privacy Policy</li>
+                            <li>Contact</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold mb-2 text-2xl">Contact</h3>
+                        <ul class="space-y-1">
+                            <li>Crechterwoord K12 <br>182 DK Alknjkcb</li>
+                            <li>03108056687</li>
+                            <li>Abdullah0@gmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+    <script src="app.js" defer></script>
+
+</body>
+
+</html>
